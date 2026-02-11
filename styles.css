@@ -1,69 +1,94 @@
-/* General Page Styles */
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
   margin: 0;
   padding: 0;
-  background-color: #f9f9f9;
-  color: #333;
+  line-height: 1.6;
 }
 
-/* Navigation Bar */
+header {
+  background-color: #111;
+  padding: 1rem 0;
+}
+
 nav {
-  background-color: #333;
-  padding: 0.5em 0;
-}
-
-nav ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
   text-align: center;
 }
 
-nav ul li {
-  display: inline;
-  margin: 0 15px;
-}
-
-nav ul li a {
-  color: white;
+nav a {
+  color: #ffffff;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 600;
+  margin: 0 15px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
 }
 
-nav ul li a:hover {
-  text-decoration: underline;
-}
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 1rem auto;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+nav a:hover {
+  color: #0d6efd; /* Bootstrap blue accent */
 }
 
-figure {
-  text-align: center;
-  margin: 2rem 0;
-}
-
-figcaption {
-  font-size: 0.9rem;
-  color: #555;
-  margin-top: 0.5rem;
-}
-/* Page Content */
 h1 {
   text-align: center;
-  margin-top: 1em;
-  color: #222;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #0d6efd;
+  padding-bottom: 0.3rem;
 }
 
 p {
-  max-width: 700px;
-  margin: 1em auto;
-  padding: 0 1em;
-  line-height: 1.6;
-  font-size: 1.1em;
+  max-width: 750px;
+  margin: 1rem auto;
+  font-size: 1.05rem;
+}
+
+img {
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+table {
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+td, th {
+  padding: 0.75rem;
+  text-align: left;
+}
+
+ul {
+  max-width: 750px;
+  margin: 1rem auto;
+  padding-left: 2rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+section {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
